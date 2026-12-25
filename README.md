@@ -39,3 +39,9 @@ python -m http.server -d _site 8000
 - 淹水判讀假設「非透明像素＝淹水」，尚待官方圖例確認。
 - 測站警戒門檻（10 / 16 mm/h）為面板自訂值，非氣象署官方標準。
 - 本站為自動彙整之參考資訊，非官方警戒或預警。
+
+## 授權 / License
+
+本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE). Creator: HHHuang.
