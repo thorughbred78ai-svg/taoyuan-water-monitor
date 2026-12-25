@@ -40,6 +40,13 @@ python -m http.server -d _site 8000
 - 測站警戒門檻（10 / 16 mm/h）為面板自訂值，非氣象署官方標準。
 - 本站為自動彙整之參考資訊，非官方警戒或預警。
 
+## Telegram 查詢與推播範例
+
+[`telegram/`](telegram/) 提供標準函式庫 Python Bot 範例：`/status`、`/district`、`/stations`、`/sensors` 指令查詢部署站靜態 JSON（13 區水情、雨量站、路面感測器）與新警戒訂閱推播。token 只走環境變數、chat id 白名單，詳見 [telegram/README.md](telegram/README.md)。
+
+### Telegram query & push example
+
+[`telegram/`](telegram/) contains a standard-library Python bot example: `/status`, `/district`, `/stations`, `/sensors` queries against the deployed static JSON (district status, rain gauges, road sensors) plus new-alert subscription pushes. Token via environment only, chat-ID allow-list; see [telegram/README.md](telegram/README.md).
 ## 授權 / License
 
 本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
