@@ -1,3 +1,17 @@
+# Taoyuan Water Monitor — Realtime water, rain and inundation
+
+> **Pain point:** Taoyuan flood signals are scattered. This monitors realtime water levels, rainfall and inundation and publishes static JSON/GeoJSON for Leaflet maps.
+
+[English](#english) | [繁體中文](#zh-tw)
+
+**One-line install:** `git clone https://github.com/thorughbred78ai-svg/taoyuan-water-monitor && cd taoyuan-water-monitor  # see README below / GitHub Pages`
+
+**Ecosystem:** [Taiwan GIS AI](https://github.com/thorughbred78ai-svg/taiwan-gis-ai) · [Gov Data MCP](https://github.com/thorughbred78ai-svg/taiwan-gov-data-mcp) · [Showcase](https://thorughbred78ai-svg.github.io/)
+
+---
+
+<a id="zh-tw"></a>
+
 # taoyuan-water-monitor
 
 # 桃園市即時水情監測
