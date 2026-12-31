@@ -35,9 +35,9 @@ jobs:
       # 只有「快速排程」才是 fast；push / 手動 / 30 分鐘排程皆為完整更新
       ETL_MODE: ${{ (github.event_name == 'schedule' && github.event.schedule != '*/30 * * * *') && 'fast' || 'full' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -51,7 +51,7 @@ jobs:
       # 快速更新：還原最近一次「完整更新」的結果（WRA 雨量網格/淹水），再只更新測站與感測器
       - name: Restore last full data (fast mode)
         if: env.ETL_MODE == 'fast'
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: data/latest
           key: latest-data-none
@@ -73,7 +73,7 @@ jobs:
 
       - name: Save full data to cache
         if: steps.emode.outputs.mode == 'full'
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: |
             data/latest
@@ -94,7 +94,7 @@ jobs:
 
       - name: Upload diagnostics artifact (full mode)
         if: always() && env.ETL_MODE == 'full'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: latest-data
           path: data/latest/
@@ -112,7 +112,7 @@ jobs:
           cp data/latest/stations.json _site/data/ 2>/dev/null || true
           cp data/latest/road_sensors.json _site/data/ 2>/dev/null || true
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
@@ -127,4 +127,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
