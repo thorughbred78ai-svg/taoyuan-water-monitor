@@ -16,7 +16,7 @@
 
 # taoyuan-water-monitor
 
-# 桃園市即時水情監測
+# 即時水情監測
 
 水利署 rasterMap（雨量 1~24h、淹水 0~6h）＋ 氣象署 O-A0002-001（雨量觀測站）
 → GitHub Actions (Python) → 靜態 JSON/GeoJSON → GitHub Pages (Leaflet)
