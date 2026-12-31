@@ -1,9 +1,9 @@
 ---
 name: taoyuan-water-monitor
-description: 查詢桃園市即時水情監測（taoyuan-water-monitor）的靜態資料（各區雨量/淹水、氣象署雨量站、路面淹水感測器）、本機跑 ETL 或預覽網站、或詢問其 API/MCP 整合方式時使用。非官方彙整參考資訊，非官方警戒或預警。
+description: 查詢台灣即時水情、雨量與淹水監測（taoyuan-water-monitor）的靜態資料（各區雨量/淹水、氣象署雨量站、路面淹水感測器）、本機跑 ETL 或預覽網站、或詢問其 API/MCP 整合方式時使用。非官方彙整參考資訊，非官方警戒或預警。
 ---
 
-# 桃園市即時水情監測 / Taoyuan Water Monitor
+# 台灣即時水情、雨量與淹水監測 / Taiwan Water Monitor
 
 創作者 Creator：HHHuang，MIT 授權。水利署 rasterMap（雨量 1~24h、淹水 0~6h）＋氣象署 O-A0002-001 雨量站＋桃園路面淹水感測器，經 Python ETL 產生靜態 JSON/GeoJSON，由 GitHub Pages（Leaflet）呈現。
 Unofficial aggregation for reference only — not an official warning or alert service.

@@ -1,4 +1,4 @@
-name: Update & Deploy Taoyuan Water Monitor
+name: Update & Deploy Taiwan Water Monitor
 
 on:
   workflow_dispatch:

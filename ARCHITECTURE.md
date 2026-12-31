@@ -1,4 +1,4 @@
-# Architecture — Taoyuan Water Monitor — Realtime water, rain and inundation
+# Architecture — Taiwan Water Monitor — Realtime water, rain and inundation
 
 ## Overview
 Public MIT service/tool (`taoyuan-water-monitor`), bilingual zh-TW/English, local-first.

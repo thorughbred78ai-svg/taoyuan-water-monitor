@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Project: Taoyuan Water Monitor — Realtime water, rain and inundation (`taoyuan-water-monitor`), public MIT, creator HHHuang.
+Project: Taiwan Water Monitor — Realtime water, rain and inundation (`taoyuan-water-monitor`), public MIT, creator HHHuang.
 
 ## For AI agents
 - Read README.md, ARCHITECTURE.md, SKILL.md (if present) before changing code.

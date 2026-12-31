@@ -29,7 +29,7 @@ ERROR_HINT = (f"請確認資料站 data/ 已部署且可連線（{BASE}；404 �
               "並檢查檔案內 updated_at 是否新鮮。")
 PUSH_TITLE = "🔔 桃園水情警戒"
 
-HELP = """桃園即時水情查詢 / Taoyuan water monitor
+HELP = """台灣即時水情查詢 / Taiwan water monitor
 /status - 13 區彙總與更新時間
 /district [區名] - 各區雨量／淹水（例：/district 中壢區）
 /stations [站名或區名] - 氣象署雨量站

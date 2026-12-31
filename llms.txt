@@ -1,4 +1,4 @@
-# Taoyuan Water Monitor — Realtime water, rain and inundation
+# Taiwan Water Monitor — Realtime water, rain and inundation
 
 > Public MIT project by HHHuang. Bilingual zh-TW/English.
 

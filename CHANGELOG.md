@@ -4,6 +4,7 @@ All notable changes to taoyuan-water-monitor are documented here.
 Format: Keep a Changelog; versioning: SemVer.
 
 ## [Unreleased]
+- Renamed project display name to 台灣即時水情、雨量與淹水監測 / Taiwan Water Monitor (header, README, Pages card, GeoSecure catalog); repo slug and data coverage unchanged. 2026-12-31.
 - hh-spec-v2 unified-spec migration (docs/CI/checker; no behaviour change).
 
 ## Unreleased

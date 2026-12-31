@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for contributing to Taoyuan Water Monitor — Realtime water, rain and inundation (MIT, HHHuang).
+Thanks for contributing to Taiwan Water Monitor — Realtime water, rain and inundation (MIT, HHHuang).
 
 - Read AGENTS.md and ARCHITECTURE.md first.
 - Bilingual zh-TW/English for user-facing text.

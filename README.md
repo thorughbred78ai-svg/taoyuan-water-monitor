@@ -1,4 +1,4 @@
-# Taoyuan Water Monitor — Realtime water, rain and inundation
+# Taiwan Water Monitor — Realtime water, rain and inundation
 
 <a id="english"></a>
 
@@ -16,7 +16,7 @@
 
 # taoyuan-water-monitor
 
-# 即時水情監測
+# 台灣即時水情、雨量與淹水監測
 
 水利署 rasterMap（雨量 1~24h、淹水 0~6h）＋ 氣象署 O-A0002-001（雨量觀測站）
 → GitHub Actions (Python) → 靜態 JSON/GeoJSON → GitHub Pages (Leaflet)
