@@ -1,5 +1,8 @@
 # Taiwan Water Monitor — Realtime water, rain and inundation
 
+> **Maintenance status: frozen / 維護狀態：凍結。** No new features; security/dependency fixes only. For active development see [taiwan-water-hub](https://github.com/thorughbred78ai-svg/taiwan-water-hub) (Taiwan Water Hub). 本專案已凍結新功能，僅修安全與依賴問題；現役開發請見 [taiwan-water-hub](https://github.com/thorughbred78ai-svg/taiwan-water-hub)。
+
+
 <a id="english"></a>
 
 > **Pain point:** Taoyuan flood signals are scattered. This monitors realtime water levels, rainfall and inundation and publishes static JSON/GeoJSON for Leaflet maps.
